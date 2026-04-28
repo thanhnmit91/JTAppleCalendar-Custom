@@ -12,4 +12,7 @@ Pod::Spec.new do |s|
   s.source_files = 'Sources/**/*.swift'
   s.requires_arc = true
   s.frameworks   = 'UIKit'
+
+  # 🔥 THÊM DÒNG NÀY
+  s.swift_version = '4.0'
 end
